@@ -1,14 +1,32 @@
-# 🌐 Emp360 — Enterprise Workforce Management System
+# 🌐 Emp360: Workforce Management System
 
+**A full-stack workforce management app with Admin, Manager and Employee roles, JWT login, duty assignment and leave approvals. Built with Spring Boot 3 and React 18.**
+
+[![Backend CI](https://github.com/TheRJHub/Emp360/actions/workflows/ci.yml/badge.svg?branch=backend)](https://github.com/TheRJHub/Emp360/actions/workflows/ci.yml)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3.3-brightgreen.svg?logo=springboot)](https://spring.io/projects/spring-boot)
 [![React](https://img.shields.io/badge/React-18.3.1-61dafb.svg?logo=react)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-5.4.2-646CFF.svg?logo=vite)](https://vitejs.dev/)
 [![Java](https://img.shields.io/badge/Java-17-ED8B00.svg?logo=openjdk)](https://adoptium.net/)
-[![JWT](https://img.shields.io/badge/Auth-JWT%20Tokens-black.svg?logo=jsonwebtokens)](https://jwt.io/)
+[![JWT](https://img.shields.io/badge/Auth-JWT-black.svg?logo=jsonwebtokens)](https://jwt.io/)
 
-**Emp360** is a full-stack, enterprise-grade Employee and Workforce Management System built with a **Spring Boot 3** REST API backend and a high-performance **React 18 (Vite)** single-page frontend. It offers complete lifecycle management for personnel, role-based organizational controls, task delegation, and time-off request approvals.
+![Emp360 demo](docs/demo.gif)
+<!-- Record: log in as admin → approve an employee → assign a duty → log in as employee → apply for leave → manager approves. Save as docs/demo.gif -->
+
+## ✨ Features
+
+- 🔐 **JWT login** for three roles: `ADMIN`, `MANAGER`, `EMPLOYEE`
+- 👑 **Admin**: approve or reject new employees, add or remove managers, assign duties, see headcounts and every leave request
+- 👔 **Manager**: see assigned duties, approve or reject team leave requests, apply for own leave
+- 💼 **Employee**: self-register (with photo upload), view profile and duties, apply for leave and track its status
+- 📊 **Dashboard** with live counts, plus toast notifications
+- ⚡ **Zero-setup run**: H2 in-memory DB with seeded demo accounts; MySQL via environment variables
+
+**Stack:** Java 17 · Spring Boot 3.3 · Spring Data JPA · JJWT · H2 / MySQL · React 18 · Vite · Lucide icons
+
+**Try it:** run the [backend](#step-1-run-backend-backend-branch) and the [frontend](#step-2-run-frontend-frontend-branch), then log in as `admin` / `admin123` ([all demo accounts](#-pre-seeded-accounts-for-testing)).
 
 ---
+
+# 📖 Details
 
 ## 🌿 Branch Architecture
 
