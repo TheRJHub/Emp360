@@ -8,8 +8,9 @@
 [![Java](https://img.shields.io/badge/Java-17-ED8B00.svg?logo=openjdk)](https://adoptium.net/)
 [![JWT](https://img.shields.io/badge/Auth-JWT-black.svg?logo=jsonwebtokens)](https://jwt.io/)
 
+<!-- Uncomment once docs/demo.gif exists:
 ![Emp360 demo](docs/demo.gif)
-<!-- Record: log in as admin → approve an employee → assign a duty → log in as employee → apply for leave → manager approves. Save as docs/demo.gif -->
+Record: log in as admin → approve an employee → assign a duty → log in as employee → apply for leave → manager approves. Save as docs/demo.gif -->
 
 ## ✨ Features
 
